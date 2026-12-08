@@ -115,6 +115,10 @@
   .project-card h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 500; margin: 0 0 4px; font-size: 1.15rem; }
   .project-card .stack { font-size: 0.82rem; color: var(--ink-soft); margin: 6px 0 12px; font-style: italic; }
   .project-card p { margin: 0; font-size: 0.97rem; }
+  .project-card .store-link { display: inline-block; margin-top: 10px; font-size: 0.88rem; color: var(--accent); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+  .project-card .store-link:hover { text-decoration-color: var(--accent); }
+  .project-card .shots { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+  .project-card .shots img { width: 92px; border-radius: 8px; border: 1px solid var(--rule); display: block; }
 
   footer { margin-top: 64px; padding-top: 22px; border-top: 1px solid var(--rule); font-size: 0.85rem; color: var(--ink-soft); }
 </style>
@@ -176,11 +180,23 @@
   </section>
 
   <section>
-    <h2>A project of mine</h2>
+    <h2>Projects of mine</h2>
     <div class="project-card">
       <h3>Food Time</h3>
       <div class="stack">Flutter · Supabase · PostgreSQL · Firebase Cloud Messaging · Cloudflare</div>
-      <p>A mobile app for sharing meals with friends inside private groups ("tables") — post a photo of what you're eating, react, comment, and get notified. Built solo end to end, including an LLM-based check that keeps posts on-topic. Currently in closed testing on Google Play.</p>
+      <p>A mobile app for sharing meals with friends inside private groups ("tables") — post a photo of what you're eating, react, comment, and get notified. Built solo end to end, including an LLM-based check that keeps posts on-topic. Live on the App Store; currently in closed testing on Google Play.</p>
+      <a class="store-link" href="https://apps.apple.com/us/app/food-time-share-daily-meals/id6822912448" target="_blank" rel="noopener">View on the App Store →</a>
+      <div class="shots">
+        <img src="assets/food-time/01_tables.png" alt="Food Time tables screen">
+        <img src="assets/food-time/02_table_feed.png" alt="Food Time table feed">
+        <img src="assets/food-time/03_notifications.png" alt="Food Time notifications">
+      </div>
+    </div>
+    <div class="project-card" style="margin-top: 28px;">
+      <h3>Object &amp; Barcode Vision</h3>
+      <div class="stack">Grounding DINO · SAM · Code128 decoder · 3D surface-normal estimation</div>
+      <p>A zero-shot computer vision system for object detection and barcode decoding in real images, built from scratch with no closed-set or pretrained detectors. Combines Grounding DINO and SAM for open-vocabulary object detection, a hand-written Code128 barcode decoder, and 3D surface-normal estimation.</p>
+      <a class="store-link" href="https://github.com/g-rallo/object-and-barcode-vision" target="_blank" rel="noopener">View on GitHub →</a>
     </div>
   </section>
 
