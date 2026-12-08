@@ -113,6 +113,7 @@
 
   .project-row {
     display: flex;
+    align-items: flex-start;
     gap: 28px;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
@@ -131,6 +132,9 @@
   .project-card .store-link:hover { text-decoration-color: var(--accent); }
   .project-card .shots { display: flex; gap: 10px; margin-top: 14px; }
   .project-card .shots img { flex: 1 1 0; min-width: 0; max-width: 92px; border-radius: 8px; border: 1px solid var(--rule); display: block; }
+  .project-card .shots.shots-grid { display: grid; grid-template-columns: 1fr 1fr; }
+  .project-card .shots.shots-grid img { width: 100%; max-width: 100%; height: auto; }
+  .project-card .shots.shots-grid img:last-child { grid-column: 1 / -1; }
 
   footer { margin-top: 64px; padding-top: 22px; border-top: 1px solid var(--rule); font-size: 0.85rem; color: var(--ink-soft); }
 </style>
@@ -197,7 +201,7 @@
       <div class="project-card">
         <h3>Food Time</h3>
         <div class="stack">Flutter · Supabase · PostgreSQL · Firebase Cloud Messaging · Cloudflare</div>
-        <p>A mobile app for sharing meals with friends inside private groups ("tables") — post a photo of what you're eating, react, comment, and get notified. Built solo end to end, including an LLM-based check that keeps posts on-topic. Live on the App Store; currently in closed testing on Google Play.</p>
+        <p>A mobile app for sharing meals with friends inside private groups ("tables") - post a photo of what you're eating, react, comment, and get notified. Built solo end to end, including an LLM-based check that keeps posts on-topic. Live on the App Store; currently in closed testing on Google Play.</p>
         <a class="store-link" href="https://apps.apple.com/us/app/food-time-share-daily-meals/id6822912448" target="_blank" rel="noopener">View on the App Store →</a>
         <div class="shots">
           <img src="assets/food-time/01_tables.png" alt="Food Time tables screen">
@@ -210,7 +214,7 @@
         <div class="stack">Grounding DINO · SAM · Code128 decoder · 3D surface-normal estimation</div>
         <p>A zero-shot computer vision system for object detection and barcode decoding in real images, built from scratch with no closed-set or pretrained detectors. Combines Grounding DINO and SAM for open-vocabulary object detection, a hand-written Code128 barcode decoder, and 3D surface-normal estimation.</p>
         <a class="store-link" href="https://github.com/g-rallo/object-and-barcode-vision" target="_blank" rel="noopener">View on GitHub →</a>
-        <div class="shots">
+        <div class="shots shots-grid">
           <img src="assets/object-barcode-vision/01_detection.jpg" alt="Open-vocabulary object detection boxes on a table of real objects">
           <img src="assets/object-barcode-vision/02_barcode.jpg" alt="Decoded Code128 barcode value overlaid on a detected object">
           <img src="assets/object-barcode-vision/03_lookup.jpg" alt="Barcode-to-object lookup result across a scene of several objects">
