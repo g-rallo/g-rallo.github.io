@@ -124,16 +124,16 @@
   .project-row::-webkit-scrollbar { height: 6px; }
   .project-row::-webkit-scrollbar-track { background: transparent; }
   .project-row::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 3px; }
-  .project-card { border-left: 2px solid var(--accent); padding-left: 22px; flex: 0 0 auto; width: min(420px, 86%); scroll-snap-align: start; display: flex; flex-direction: column; }
+  .project-card { border-left: 2px solid var(--accent); padding-left: 22px; flex: 0 0 auto; width: min(460px, 88%); scroll-snap-align: start; display: flex; flex-direction: column; }
   .project-card h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 500; margin: 0 0 4px; font-size: 1.15rem; }
   .project-card .stack { font-size: 0.82rem; color: var(--ink-soft); margin: 6px 0 12px; font-style: italic; }
   .project-card p { margin: 0; font-size: 0.97rem; }
   .project-card .store-link { display: inline-block; margin-top: 10px; font-size: 0.88rem; color: var(--accent); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
   .project-card .store-link:hover { text-decoration-color: var(--accent); }
   .project-card .spacer { flex: 1 1 auto; }
-  .project-card .shots { display: flex; gap: 10px; margin-top: 14px; }
-  .project-card .shots img { flex: 1 1 0; min-width: 0; max-width: 92px; border-radius: 8px; border: 1px solid var(--rule); display: block; }
-  .project-card .shots.shots-cv img { max-width: 190px; }
+  .project-card .shots { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+  .project-card .shots img { width: 100%; max-width: 280px; margin: 0 auto; border-radius: 8px; border: 1px solid var(--rule); display: block; }
+  .project-card .shots.shots-cv img { max-width: 420px; }
 
   footer { margin-top: 64px; padding-top: 22px; border-top: 1px solid var(--rule); font-size: 0.85rem; color: var(--ink-soft); }
 </style>
@@ -204,9 +204,7 @@
         <a class="store-link" href="https://apps.apple.com/us/app/food-time-share-daily-meals/id6822912448" target="_blank" rel="noopener">View on the App Store →</a>
         <div class="spacer"></div>
         <div class="shots">
-          <img src="assets/food-time/01_tables.png" alt="Food Time tables screen">
-          <img src="assets/food-time/02_table_feed.png" alt="Food Time table feed">
-          <img src="assets/food-time/03_notifications.png" alt="Food Time notifications">
+          <img src="assets/food-time/02_table_feed.png" alt="Food Time table feed, showing posted meals with captions and comments">
         </div>
       </div>
       <div class="project-card">
